@@ -1,0 +1,1 @@
+![](https://github.com/kibitok/admi-socialisation/blob/master/login.png)the appearance of the login page
