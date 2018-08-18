@@ -1,0 +1,1 @@
+![](https://github.com/kibitok/admi-socialisation/blob/master/hme.png)
